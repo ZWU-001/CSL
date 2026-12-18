@@ -54,7 +54,7 @@ CSL/
 ├── classical_pi_benchmark.R                     # Benchmark: classical LM prediction intervals
 ├── split_rule_sensitivity.R                     # Sensitivity: alternative train/calibration splits
 ├── tree_plots.R                                 # Variable importance and tree-based plots
-└── 
+└── CSL_Combination.R                            # Unified R script for reproducing all NHANES application results and figures
 ```
 
 ## Case study summary
